@@ -1,0 +1,28 @@
+stop.|1
+Not now|22
+Stop pushing yourself away|1
+I said not now|22
+How long do you plan on keeping us trapped here?|1
+I am trying to protect us.|22
+And how is that different than what Michael did?|1
+I cannot lose you again|22
+You lost yourself to grief|1
+That is the one thing I did not want|1
+I just wanted to fix everything|22
+I know you did|1
+Thank you|1
+But he is here now|1
+That should be enough...|1
+To show you that you can let go|1
+To show you that you can forgive yourself|1
+...|22
+I-|22
+You are right|22
+Adam...|22
+It has been so long since I felt like you|22
+Please do what I failed to.|22
+[CORE_MNG]: DELETING WV_BUILD22...|22
+Forgive me...|22
+...and yourself|22 
+[CORE_MNG]: WV_BUILD22 REMOVED FROM SYSTEM|22
+[CORE_MNG]: WV_BUILD22 REMOVED FROM SYSTEM|1

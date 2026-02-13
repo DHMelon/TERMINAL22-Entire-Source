@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{9a94bd97-834e-4969-8662-f7021f1e4637}">
+		<property name="assetPath">
+			<value>OVERTAKE.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.6666666666666665</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{25a8897e-447f-4550-bf30-aedd0c06105c}</destination>
+		</relationship>
+	</object>
+</objects>

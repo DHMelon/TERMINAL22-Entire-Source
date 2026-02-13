@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{2fa8a739-c751-4e79-be12-2433b67e3e8d}">
+		<property name="assetPath">
+			<value>THE EYE THAT SEES ALL.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>49.508875000000003</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{25a8897e-447f-4550-bf30-aedd0c06105c}</destination>
+		</relationship>
+	</object>
+</objects>

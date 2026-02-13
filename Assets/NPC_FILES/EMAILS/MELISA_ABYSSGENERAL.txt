@@ -1,0 +1,13 @@
+From: Melisa Glist <mailto:glist@abyss.com>
+To: <@acpdu.com>
+Subject: File formatting guidelines
+
+Hi everyone,
+
+I just want to notify every one of our new guidelines for naming files.
+I got word from the managers that for easy access any and all forms of profile files and session files should be named in a specific format so please take note.
+
+Sessions: NAMEOFSUBJECT_SESSION_SESSIONNUMBER
+Profile Files: ACPDU_NAMEOFSUBJECT
+
+Thank you for your time in advance, everyone.

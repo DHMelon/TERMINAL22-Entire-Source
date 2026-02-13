@@ -1,0 +1,2 @@
+!QUICK TERMINAL TIPS!
+Did you know: You can use the [UP-ARROW] and [DOWN-ARROW] keys to navigate command history to automatically return the commands you have previously typed to avoid re-typing them! This is used to make things much faster!

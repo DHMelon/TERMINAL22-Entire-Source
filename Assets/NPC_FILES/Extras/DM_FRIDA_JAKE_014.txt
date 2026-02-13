@@ -1,0 +1,13 @@
+FRIDA: Hey, how are you doing?
+
+JAKE: I'm doing okay, what about you?
+
+FRIDA: I'm alive.
+
+JAKE: Any particular reason you wanted to talk to me, or just saying hi?
+
+FRIDA: No, I'm just saying hi.
+
+JAKE: Then hi.
+
+FRIDA: Hi.

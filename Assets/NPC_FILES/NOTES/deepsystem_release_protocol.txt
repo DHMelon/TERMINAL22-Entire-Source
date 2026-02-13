@@ -1,0 +1,12 @@
+[story:michael]
+---------------------
+The following is the set of terminal commands that can be used on UNIT22 in order to release MODEL1 from the deepsystem isolation and access the deepsystem. Please only use it when the permanent solution is ready to implement and set up.
+---------------------
+
+1-) deepsystem:isolation:end
+2-) deepsystem:firewall:3219:exitprotocol
+3-) deepsystem:key:true:[key here]
+
+---------------------
+The updated key reported by Mika from Abyss should be used.
+---------------------

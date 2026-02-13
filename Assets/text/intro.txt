@@ -1,0 +1,45 @@
+[LIAM] Hello, I am a representative from Abyss and we hope your test unit arrived with no issues.
+[LIAM] I am here to just make sure that everything is in order before you begin your task.
+[LIAM] From your file here I can see that you are Adam Rime and you've been delivered unit 22, is this correct, it should be written on the paper you received.
+[LIAM] Hello?
+[LIAM] Can you hear me?
+[LIAM] There seems to either be an issue with your microphone array or the communication system. If you can hear me could you type and submit something?
+[lock-text:false]
+[wait-input:any]
+[lock-text:true]
+[LIAM] I can see that I can contact you so the issue must be at your end. This is fine, as your task does not require any audio inputs from your side.
+[LIAM] That means we can begin.
+[wait:1]
+[LIAM] I welcome you to the temporary testing team for project BEYOND.
+[LIAM] The device you've been provided with, or as we call it, TERMINAL has the capability to connect to any network and dig around in the devices of said network.
+[LIAM] We apologize for not mentioning any details earlier, this was due to the classified nature of this project and we hope you understand.
+[LIAM] Your task today will be to test these capabilities and generate feedback for our teams.
+[LIAM] As you know, you've been selected from a special list of government-issued Secret Service workers, so we expect you to not disappoint.
+[LIAM] Now let's begin by going over the basics.
+[LIAM] You can use the command "network switch [network_name]" to connect to any network around the world. You just have to know their name.
+[LIAM] To learn the basics why don't you try connecting to the "localhost"?
+[LIAM] Simply typing "network switch localhost" should work.
+[LIAM] Go ahead, give it a try.
+[lock-text:false]
+[wait-input:network;switch;localhost]
+[lock-text:true]
+[wait:1]
+[LIAM] You got it.
+[wait:1]
+[LIAM] Now that you are in the local test network, let's show you what you should do when you make your way into a network.
+[LIAM] You will be infiltrating these networks to dig around in the devices connected to them, so let's check what devices are connected to this network.
+[LIAM] Use the command "device scan" to see what devices are connected to the network.
+[lock-text:false]
+[wait-input:device;scan]
+[lock-text:true]
+[wait:1]
+[LIAM] See, those are our test devices. Normally there'd be a lot more connected to a network, but to make this whole thing easier we just included two.
+[LIAM] Now I want you to connect to VM932. To do this you either need the password or to attack the device to break in.
+[LIAM] In this case you don't have a password so let's attack it.
+[LIAM] Use "crack [device_name]" to attack the device.
+[tutorial:1]
+[lock-text:false]
+[wait-input:crack;VM932]
+[lock-text:true]
+[wait:5]
+[lock-text:false]

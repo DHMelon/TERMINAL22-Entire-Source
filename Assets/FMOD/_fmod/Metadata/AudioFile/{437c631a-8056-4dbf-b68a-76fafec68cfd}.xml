@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{437c631a-8056-4dbf-b68a-76fafec68cfd}">
+		<property name="assetPath">
+			<value>Locks And Unlocks.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>10.285708333333334</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{25a8897e-447f-4550-bf30-aedd0c06105c}</destination>
+		</relationship>
+	</object>
+</objects>

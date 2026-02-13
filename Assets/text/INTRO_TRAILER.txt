@@ -1,0 +1,3 @@
+[LIAM] Hello, I am a representative from Abyss and we hope your test unit arrived with no issues.
+[LIAM] The device you've been provided with has the capability to hack into any system in the world.
+[wait:10]

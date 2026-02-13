@@ -1,0 +1,26 @@
+--CONNECTIVITY---
+    crack [name_of_device] - Starts a firewall cracking process in order to password access protected machines
+    device scan - Scans and shows all devices connected to this network
+    device info [name_of_device] - Shows important information about the device
+    device connect [name_of_device] - Attempts a connection to the device
+    connect [name_of_device] - Attempts a connection to the device
+    disconnect - Disconnect from the currently connected machine
+
+--NETWORK--
+    network scan - Search for a parallel network saved in the currently connected machine
+    network switch [name_of_network] - Switch to a new network
+    network current - Display the name of the current network
+
+--LOCAL--
+    savedpasswords - View all of the passwords for previously connected machines
+    clear - Clear terminal output
+    e22-compile-progress - Displays &^£$^%*$£ compile progression
+   
+--FILES--
+    view [name_of_file] - View named file (TEXT)
+    play [name_of_file] - Play named file (AUDIO & VIDEO)
+    filescan - View all files on the currently connected device (HIDDEN FILES EXCLUDED)
+    exit - Exit from file view (INCLUDING THIS FILE)
+    save - Save your progress.
+    hint - Receive hints.
+    quit-game - Exit game.

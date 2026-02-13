@@ -1,0 +1,9 @@
+From: Lilith Iman <mailto:iman@abyss.com>
+To: <vermont@abyss.com>
+Subject: Can you please update our log server password?
+
+Hi,
+
+People in the development team are talking about the log server again. It is still set to the default password, you should probably change that.
+
+Thanks.

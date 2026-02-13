@@ -1,0 +1,2 @@
+!QUICK TERMINAL TIPS!
+Did you know: When you see a half transparent preview for a command, you can press the [TAB] key to auto-fill said command to use the terminal faster!

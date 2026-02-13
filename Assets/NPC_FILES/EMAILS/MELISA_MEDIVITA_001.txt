@@ -1,0 +1,11 @@
+[story:liamEVE]
+From: Melisa Glist <mailto:glist@abyss.com>
+To: <medivitadesk@genmail.com>
+Subject: Network Issue
+
+Hi,
+
+Your servers are running as intended and the data is safe. Your access issues are caused by the new change in our server management system. We now add "-MEDIWORKS" at the end of medical institution servers, this is why you could not connect by using the old name. This change was made to give them a higher priority in case of high traffic across all of our servers so you can operate your services without interruption no matter what as medical services are considered top priority in our new terms. I apologize if you were not informed about this change. We will make sure this does not happen again in the future if there are any more changes to our system that may cause access issues.
+
+Thank you for your patience.
+Melisa Glist: Head of Client Relations

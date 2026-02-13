@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Workspace" id="{39ee3af8-8b02-4790-812a-aae20cfe159d}">
+		<relationship name="projectSettings">
+			<destination>{e3806657-5137-4b40-80ce-625f7a191b0d}</destination>
+		</relationship>
+		<relationship name="changelist">
+			<destination>{5821bbd1-55c4-4a07-9fab-ece72042e688}</destination>
+		</relationship>
+	</object>
+	<object class="ProjectSettings" id="{e3806657-5137-4b40-80ce-625f7a191b0d}">
+		<relationship name="activePlatform">
+			<destination>{574590f0-d0d3-4572-a1ad-184e497faed1}</destination>
+		</relationship>
+	</object>
+	<object class="WorkspaceChangelist" id="{5821bbd1-55c4-4a07-9fab-ece72042e688}" />
+</objects>

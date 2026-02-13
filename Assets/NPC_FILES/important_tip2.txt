@@ -1,0 +1,2 @@
+!QUICK TERMINAL TIPS!
+Did you know: You can use the command "hint" if you are stuck to get small hints as to what you should do next.

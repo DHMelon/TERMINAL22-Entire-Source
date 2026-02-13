@@ -1,0 +1,26 @@
+[story:sandraHACK]
+--NEURAL PROCESSING UNIT REPORT--
+The basic neural structure has shown stability, unlike the previous unit.
+It is picking up basic behavioral patterns however, it is having issues processing memories.
+This should be referred back to the development team at the headquarters.
+Progress is steady.
+
+--ENERGY REPORT--
+22 has been using significantly less energy than our previous model. 
+This might be due to the events that have occurred with our previous system but it is more efficient.
+The energy levels are about around what an average desktop computer uses under medium load (180W).
+
+--PROCESSING REPORT--
+22 has shown less processing potential than our previous subject. This is unusual but might
+be due to the difference between Eveline and Adam.
+
+--DEEPSYSTEM--
+The deepsystem failsafe developed by Ripple is still holding it at bay. Even though this is the case as long as it's in that machine and we can't get it out, there's nothing we can do.
+22 has been showing signs of unnatural memories and behavior possibly triggered by that.
+
+--SCHEDULE--
+Orders from the big team came in. We need to implement it into TERMINAL22. Make sure to keep it
+in check so it doesn't get mixed up with the other demo units that'll be sent out soon.
+
+--FURTHER ACTION--
+Send a detailed write-up on the more permanent solution and send it to the shared network folder under SSCO-PRIVATE.

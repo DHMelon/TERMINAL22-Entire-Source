@@ -1,0 +1,17 @@
+[LIAM] I’m contacting you once again as unauthorized access prints were found in actual abyss systems. 
+[LIAM] As you’re not the only one out of our testing team that did this mistake we will chalk it up to me forgetting to mention this in the rules. 
+[LIAM] However, although your machine is capable of doing such things, under no circumstance are you allowed to go in and dig around in Abyss systems.
+[LIAM] If you continue to do so this will end in the termination of your contract and the disabling of your machine.
+[LIAM] Thank you for your work and sorry for the inconvenience.
+[wait:2]
+[CALLERID:NULL] Delete it.
+[CALLERID:NULL] Delete your prints.
+[CALLERID:NULL] I know what you’re looking for
+[CALLERID:NULL] The command is printx delete auth22subsys unitcode284927
+[lock-text:false]
+[wait-input:printx;delete;auth22subsys;unitcode284927]
+[lock-text:true]
+[wait:3]
+[CALLERID:NULL] Keep going.
+[CALLERID:NULL] They can't stop you.
+[CALLERID:NULL] She’s in there.

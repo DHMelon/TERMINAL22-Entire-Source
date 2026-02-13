@@ -1,0 +1,4 @@
+[story:sandra1]
+[savepass:logserver;o3159&&cni09]
+The password for the log server is o3159&&cni09
+He's hiding something in there.

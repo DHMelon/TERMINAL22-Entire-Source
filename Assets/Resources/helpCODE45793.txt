@@ -1,0 +1,18 @@
+--NODE-CONNECTIONS---
+    connect [name_of_node] - Start the cracking process of the named node for access
+    neuralnode scan - Scans and shows all nodes
+    neuralnode info [name_of_node] - Shows important information about the node
+    neuralnode connect [name_of_node] - Start the cracking process of the named node for access
+    disconnect - Disconnect from the currently connected node
+
+--TERMINAL--
+    clear - Clear terminal output
+    e22-compile-progress - Displays &^£$^%*$£ compile progression
+   
+--MEMORY--
+    view [name_of_memory] - View named MEMORYCACHE (TEXT)
+    play [name_of_file] - Play named MEMORYCACHE (AUDIO & VIDEO)
+    memoryscan - View all MEMORYCACHES on the currently connected device
+    exit - Exit from file/MEMORYCACHE view (INCLUDING THIS FILE)
+    save - Save your progress.
+    quit-game - Exit game.

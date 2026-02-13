@@ -1,0 +1,16 @@
+[lock-text:true]
+[LIAM] Sometimes you may see files you cannot open with "view".
+[LIAM] This is due to them being a video or audio file. For video and audio files you need to use the "play" command.
+[LIAM] You are pretty much set. Just one more thing...
+[LIAM] I mentioned before that the only way of connecting to other networks is by knowing their name.
+[LIAM] One way to discover these network names is by checking for parallel networks.
+[LIAM] Sometimes devices will have the names of other networks saved. This is called a parallel network.
+[LIAM] You can check if the device you are connected to has a parallel network by using the command "network scan". Give it a try.
+[lock-text:false]
+[wait-input:network;scan]
+[lock-text:true]
+[LIAM] Well, that's your lead. You can now switch to that network and start looking around and testing your unit.
+[LIAM] If you ever forget anything or just want to check the full list of commands, you can always use the command "help" to see a full list of commands.
+[LIAM] You will not be contacted further unless you are to break any clauses in your contract or we run a recall on your unit.
+[LIAM] Hope your testing goes well.
+[lock-text:false]

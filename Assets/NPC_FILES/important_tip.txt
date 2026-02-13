@@ -1,0 +1,2 @@
+!QUICK TERMINAL TIPS!
+Did you know: You can use the command "save" to save your progress. If no icon is visible once you try to use the command, it means your current progress is already saved and there is no need to save anything else. If there is a successful save you will see an icon at the right bottom side of the screen.

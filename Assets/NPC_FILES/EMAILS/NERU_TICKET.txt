@@ -1,0 +1,7 @@
+From: Neru Wit <mailto:witt@pmail.com>
+To: <voidsupport@abyss.com>
+Subject: Viewing Issue
+
+We started renting a server from your services last year and we have been really satisfied with your service. 
+However, lately we have noticed that it keeps reporting one active viewing session for the server. 
+Is this a bug? Just wanted to be sure there is no security breach on our end.

@@ -1,0 +1,41 @@
+[LIAM] Great job. Just so you know, it won't be so easy next time. Depending on the machine's security level the process may vary.
+[LIAM] Now that you managed to make your way into the device, you have their password saved if you ever want to connect back to it.
+[LIAM] You can view saved passwords by using the command "savedpasswords"
+[LIAM] No need to try that right now though. You've made your way into a machine so now you have to look for information. The most efficient way to go about this is to run the "filescan" command.
+[LIAM] Give it a try.
+[lock-text:false]
+[wait-input:filescan]
+[lock-text:true]
+[wait:1]
+[LIAM] Now you can see that there is one available file on this machine called test.
+[LIAM] You can view this file by using the command "view test" and exit the file when you are done using the "exit" command.
+[lock-text:false]
+[wait-input:view;test]
+[wait-input:exit]
+[lock-text:true]
+[LIAM] Not all files are directly visible to unwanted guests like ourselves. Sometimes people who know what they are doing go into the extra effort of hiding files.
+[LIAM] These files cannot be revealed in a filescan, nor by any other command.
+[LIAM] The only way of accessing these files is by knowing their name on the disk.
+[LIAM] For example the one you are connected to right now should have a file called test[HIDDEN]. Try looking at it by typing "view test[HIDDEN]".
+[lock-text:false]
+[wait-input:view;test{HIDDEN}]
+[wait-input:exit]
+[lock-text:true]
+[LIAM] If a file is hidden, there's a chance that it contains something important. So pay attention to what file may or may not exist in certain machines.
+[LIAM] Now that we are done here we can disconnect from this machine using the "disconnect" command.
+[lock-text:false]
+[wait-input:disconnect]
+[lock-text:true]
+[LIAM] Remember the other machine we had? Now you need to connect to that one. However if you try, you will see that attacking the machine just won't work this time.
+[LIAM] Some machines can have stronger firewalls than others, which can make them immune to a direct attack.
+[LIAM] To connect to these machines, you need to get access to their password directly.
+[LIAM] Sometimes machines will have an exposed password. This is an easy way into any machine, uncrackable or not.
+[LIAM] Try "device info VM324" to display relevant information about a machine. Including the password if it is exposed.
+[lock-text:false]
+[wait-input:device;info;VM324]
+[lock-text:true]
+[LIAM] Now, try connecting to the machine by using the password. You can use "connect VM324" for a direct connection.
+[lock-text:false]
+[wait-input:connect;VM324]
+[wait-input:dontguessplease]
+[lock-text:true]

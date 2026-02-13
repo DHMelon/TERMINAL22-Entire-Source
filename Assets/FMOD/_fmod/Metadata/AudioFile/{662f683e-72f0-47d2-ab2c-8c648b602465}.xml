@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{662f683e-72f0-47d2-ab2c-8c648b602465}">
+		<property name="assetPath">
+			<value>Into The Network.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>132.89270833333333</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{25a8897e-447f-4550-bf30-aedd0c06105c}</destination>
+		</relationship>
+	</object>
+</objects>

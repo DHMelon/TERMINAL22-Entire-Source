@@ -1,0 +1,5 @@
+From: Vermont Whispers <mailto:vermont@abyss.com>
+To: <iman@abyss.com>
+Subject: No
+
+It is not set to the factory password, it's set to my PC's default password which was a randomly generated array of characters. I set the log server to that exact password cause I am the only person who uses that damn thing anyways.

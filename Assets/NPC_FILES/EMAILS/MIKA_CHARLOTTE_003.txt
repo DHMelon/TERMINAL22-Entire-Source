@@ -1,0 +1,7 @@
+From: Mika Cimen <mailto:cimen@abyss.com>
+To: <lindsay@pmail>
+Subject: deepsystem command format
+
+Charlotte,
+
+The demo has the deepsystem commands formatted in the wrong way. It should be deepsystem:key:true:[keycode_here] not the way you formatted it. Please correctly reformat the previous 2 commands as well.

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{419ece95-377f-4a3b-9c79-b77e5f4e932e}">
+		<property name="name">
+			<value>position</value>
+		</property>
+		<relationship name="folder">
+			<destination>{71380471-57bf-467e-9a55-61567542f6fa}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{68916824-4887-4671-bb3b-3295af722f74}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{68916824-4887-4671-bb3b-3295af722f74}">
+		<property name="maximum">
+			<value>15</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

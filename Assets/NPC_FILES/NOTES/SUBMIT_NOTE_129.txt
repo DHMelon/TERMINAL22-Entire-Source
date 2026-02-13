@@ -1,0 +1,11 @@
+---ATTEMPT #1---
+CoRE: V1.32.1
+Subject: Eveline
+Lead: #439
+-----------------------
+Final Note | Conclusion:
+
+The CoRE failed to shift from sequence 3 to sequence 4. It tried to quit to sequence 1, this might warrant an edit to the design and due to the usage of titanium instead of the initially suggested granite. Needs further discussion but the fact that it was able to move to sequence 3 suggests that the initial energy was successfully utilized. I can't believe Michael was right about this.
+
+#432
+-----------------------

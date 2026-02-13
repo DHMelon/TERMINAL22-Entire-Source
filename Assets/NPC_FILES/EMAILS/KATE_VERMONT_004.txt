@@ -1,0 +1,9 @@
+From: Kate Simon <mailto:simon@abyss.com>
+To: <vermont@abyss.com>
+Subject: Client Issue
+
+Hi,
+
+One of our bigger customers who use our server hosting service reported issues about random text files with weird names appearing in their server logs. They can't tell if this is some intern playing a joke or a bug. Their network should be saved as "NETWORK-NEWS" on our servers so can you check if everything is in order, please?
+
+Thanks.
